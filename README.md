@@ -16,4 +16,6 @@
   <details align=center>
     <summary> lazy </summary>
     <p> wip </p>
+    <img src="https://i.postimg.cc/FHKYYPpZ/Screenshot-2026-11-29-005016.png" alt="poop"/>
+    <p align=center> screenshotted by opioiid. </p>
   </details>
