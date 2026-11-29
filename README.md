@@ -10,11 +10,13 @@
         <img src="https://i.postimg.cc/G2PqfSvt/Untitled883-Restored-20261129093544.png" alt="miu iruma the gorgeous girl genuis~~~" />
       </td>
       <td>
-         <img src="https://i.postimg.cc/P5yd0cLW/Untitled892-20261129205536.png" alt="idk"/>
+         <img src="https://i.postimg.cc/SshFsfzW/Untitled893-20261129221532.png" alt="idk"/>
       </td>
     </tr>
   </table>
   <img src="https://i.postimg.cc/0yP8WxNX/Untitled891-20261129205605.png" alt="divider" />
+  <img src="https://i.postimg.cc/wxRLH5Qr/Untitled885-20261129205635.png" alt="divider" />
+  <img src="https://i.postimg.cc/05KDxG0h/Untitled884-20261129205620.png" alt="divider" />
   <details align=center>
     <summary> lazy </summary>
     <p> wip </p>
