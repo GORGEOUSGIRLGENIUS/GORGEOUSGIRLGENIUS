@@ -18,18 +18,18 @@
     <tr>
       <td>
         <details>
-          <summary> 1 </summary>
+          <summary> <img src="https://i.postimg.cc/fRNSV9DB/ezgif-51b6fa32d7802bae.gif" alt="le inventor~~~" /> </summary>
         <p> miu pixel: honorable mentions aka friends LOL </p>
         </details>
       </td>
     <td>
       <details>
-        <summary> 2 </summary>
+        <summary> <img src="https://i.postimg.cc/g2WLxZmM/ezgif-58fae4b51c7b0c7f.gif" alt="le entomologist~~~" /> </summary>
         <p> gonta pixel: pony badges or wtv </p>
     </td>
     <td>
       <details>
-        <summary> 3 </summary>
+        <summary> <img src="https://i.postimg.cc/Bn0PjK4m/ezgif-52ba973a6108d648.gif" alt="le supreme leader~~~" /> </summary>
         <p> kokichi pixel: random bs of ss like this <img src="https://i.postimg.cc/FHKYYPpZ/Screenshot-2026-11-29-005016.png" alt="poop"/> (credits by le opioiid) </p>
       </details>
     </td>
