@@ -14,6 +14,7 @@
       </td>
     </tr>
   </table>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&duration=2000&pause=900&color=FF006D&center=true&width=435&lines=%E2%80%9C+I'm+a+genius!+A+gorgeous+genius!+%E2%80%9D+;%E2%80%9C+Bow+down+before+my+golden+brain!+%E2%80%9D+" alt="Typing SVG" /></a> 
   <table align=center>
     <tr>
       <td>
@@ -35,7 +36,6 @@
     </td>
   </tr>
   </table>
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&duration=2000&pause=900&color=FF006D&center=true&width=435&lines=%E2%80%9C+I'm+a+genius!+A+gorgeous+genius!+%E2%80%9D+;%E2%80%9C+Bow+down+before+my+golden+brain!+%E2%80%9D+" alt="Typing SVG" /></a>
   <img src="https://i.postimg.cc/0yP8WxNX/Untitled891-20261129205605.png" alt="divider" />
   <img src="https://i.postimg.cc/wxRLH5Qr/Untitled885-20261129205635.png" alt="divider" />
   <img src="https://i.postimg.cc/05KDxG0h/Untitled884-20261129205620.png" alt="divider" />
