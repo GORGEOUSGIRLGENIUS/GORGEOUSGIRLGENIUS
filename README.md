@@ -23,6 +23,7 @@
         <details>
           <summary> <img src="https://i.postimg.cc/KvLJXB0t/ezgif-403334a0194ff6d7.gif" alt="le inventor~~~" /> </summary>
         <p> the <b>le chudss~</b>: <a href="https://github.com/opioiid">ko~</a>, <a href="https://github.com/ghostly-sorrows">spec~</a>, <a href="https://github.com/dsm6">jamie~</a>, <a href="https://github.com/qweq3e">hi</a><a href="https://github.com/ESSH-DiamonGold">deo~</a>, </p>
+          <p> this is a wip still so calm yo ######### downn :)</p>
         </details>
       </td>
     <td>
