@@ -38,6 +38,11 @@
     </td>
   </tr>
   </table>
+  <p align="center">
+  <a href="https://github.com/kittinan/spotify-github-profile">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31vncjyh63bhd26a3acwh2jrrawu&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=ff006d&bar_color_cover=false">
+  </a>
+</p>
   <p align=center>
   <img src="https://i.postimg.cc/0yP8WxNX/Untitled891-20261129205605.png" alt="divider" />
   <img src="https://i.postimg.cc/wxRLH5Qr/Untitled885-20261129205635.png" alt="divider" />
