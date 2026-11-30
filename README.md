@@ -33,7 +33,7 @@
     <td>
       <details>
         <summary> <img src="https://i.postimg.cc/rFWQ6xf1/ezgif-4b33e9ecf3ed3eb3.gif" alt="le supreme leader~~~" /> </summary>
-        <p> kokichi pixel: random bs of ss like this <img src="https://i.postimg.cc/FHKYYPpZ/Screenshot-2026-11-29-005016.png" alt="poop"/> (credits by le opioiid) </p>
+        <p> <img alt="THE UGLIEST TRIO" src="https://github.com/user-attachments/assets/16d1d39e-1e7f-42e7-a5ae-903c76abdf15" /> <img src="https://i.postimg.cc/FHKYYPpZ/Screenshot-2026-11-29-005016.png" alt="poop"/> (credits by le opioiid) </p>
       </details>
     </td>
   </tr>
