@@ -22,7 +22,7 @@
       <td>
         <details>
           <summary> <img src="https://i.postimg.cc/KvLJXB0t/ezgif-403334a0194ff6d7.gif" alt="le inventor~~~" /> </summary>
-        <p> the <b>le chudss~</b>: <a href="https://github.com/opioiid">ko~</a>, <a href="https://github.com/ghostly-sorrows">spec~</a>, <a href="https://github.com/dsm6">jamie~</a>, <a href="">hi</a><a href="">deo</a>, </p>
+        <p> the <b>le chudss~</b>: <a href="https://github.com/opioiid">ko~</a>, <a href="https://github.com/ghostly-sorrows">spec~</a>, <a href="https://github.com/dsm6">jamie~</a>, <a href="https://github.com/">hi</a><a href="">deo~</a>, </p>
         </details>
       </td>
     <td>
