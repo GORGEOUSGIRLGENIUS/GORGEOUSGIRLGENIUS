@@ -43,9 +43,3 @@
   <img src="https://i.postimg.cc/wxRLH5Qr/Untitled885-20261129205635.png" alt="divider" />
   <img src="https://i.postimg.cc/05KDxG0h/Untitled884-20261129205620.png" alt="divider" />
   </p>
-  <details align=center>
-    <summary> lazy </summary>
-    <p> wip </p>
-    <img src="https://i.postimg.cc/FHKYYPpZ/Screenshot-2026-11-29-005016.png" alt="poop"/>
-    <p align=center> screenshotted by opioiid. </p>
-  </details>
